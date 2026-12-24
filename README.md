@@ -30,6 +30,9 @@ If you know more tools, please add it in issues or add a pull requests
  - [Official Python](https://github.com/alexbers/mtprotoproxy) Easy to setup
  - [Official Python Docker](https://hub.docker.com/r/alexbers/mtprotoproxy) Easy to setup
  - [Official C++](https://github.com/TelegramMessenger/MTProxy) Hard to setup
+### Public Free Telegram Proxy
+ - InstVPN: [Persian channel](https://t.me/instvpn_persian), [Official channel](https://t.me/instvpnofficial) - Free MTProto proxy with FakeTLS, tested from Iranian networks. New links are posted in the channel when old ones get blocked.
+ 
  
 # Anti-Filter
 ## Server
